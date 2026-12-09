@@ -89,3 +89,13 @@ For more detailed information about each component:
 
 ## License
 ISC
+
+## Git Practice
+
+This section was added by Harsh
+while learning Git and GitHub.
+
+Learning topics:
+- Git branches
+- Git commits
+- GitHub collaboration
